@@ -1,0 +1,9 @@
+.conda/
+.venv/
+.env
+__pycache__/
+*.py[cod]
+output/
+output2/
+output3/
+output_oracle.sql

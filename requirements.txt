@@ -1,0 +1,4 @@
+Faker>=30
+openpyxl>=3.1
+oracledb>=2.5
+python-dotenv>=1.0
